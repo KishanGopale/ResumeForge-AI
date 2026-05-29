@@ -1,0 +1,144 @@
+%====================
+% Self-contained Data Science / Tech Resume Template
+% Based on: https://www.overleaf.com/latex/templates/data-science-tech-resume-template/zcdmpfxrzjhv
+% Original by TimmyChan - rewritten as single-file template
+%====================
+
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage[scale=0.9]{geometry}
+\usepackage[T1]{fontenc}
+
+% Colors
+\definecolor{primary}{RGB}{0, 79, 144}
+\definecolor{darktext}{gray}{0.1}
+
+% Page style
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{\color{primary}\vspace{-4pt}\scshape\raggedright\large\bfseries}{}{0em}{}[\color{primary}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\Huge \scshape Your Name} \\ \vspace{5pt}
+  \small \textit{Data Scientist / Junior Developer} \\ \vspace{5pt}
+  \raisebox{-0.1\height}\faPhone\ (xxx) xxx-xxxx ~
+  \href{mailto:yourname@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{yourname@gmail.com}} ~
+  \href{https://linkedin.com/in/username}{\raisebox{-0.2\height}\faLinkedin\ \underline{LinkedIn}} ~
+  \href{https://github.com/username}{\raisebox{-0.2\height}\faGithub\ \underline{GitHub}} ~
+  \href{https://yourportfolio.com}{\raisebox{-0.2\height}\faGlobe\ \underline{Portfolio}}
+  \vspace{-8pt}
+\end{center}
+
+%----------OBJECTIVE----------
+\section{Objective}
+\small{Results-driven data science professional with experience in machine learning, statistical analysis, and full-stack development. Seeking to leverage technical skills and analytical mindset to drive data-informed decisions.}
+\vspace{-5pt}
+
+%----------SKILLS----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item{
+    \textbf{Languages}{: Python, R, SQL, JavaScript, Java} \\
+    \textbf{Data Science}{: Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch} \\
+    \textbf{Visualization}{: Matplotlib, Seaborn, Plotly, Tableau} \\
+    \textbf{Tools}{: Git, Docker, AWS, PostgreSQL, MongoDB} \\
+    \textbf{Web}{: React, Node.js, Flask, FastAPI}
+  }
+\end{itemize}
+\vspace{-15pt}
+
+%----------EXPERIENCE----------
+\section{Technical Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {Company Name}{Jan 2022 -- Present}
+  {Data Scientist}{City, State}
+  \resumeItemListStart
+    \resumeItem{Built ML pipelines for predictive analytics, improving forecast accuracy by 25\%.}
+    \resumeItem{Developed interactive dashboards using Plotly and Streamlit for stakeholder reporting.}
+    \resumeItem{Designed and maintained ETL workflows processing 10M+ records daily.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Company Name}{Jun 2020 -- Dec 2021}
+  {Junior Developer}{City, State}
+  \resumeItemListStart
+    \resumeItem{Developed RESTful APIs using Flask and FastAPI for internal data services.}
+    \resumeItem{Implemented automated testing pipelines, reducing bug reports by 30\%.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%----------EDUCATION----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {University Name}{2016 -- 2020}
+  {B.S. in Computer Science}{GPA: 3.8/4.0}
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%----------ACTIVITIES----------
+\section{Activities}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Data Science Club}{2019 -- 2020}
+  {President}{University Name}
+  \resumeItemListStart
+    \resumeItem{Organized workshops on ML and data visualization for 100+ members.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\end{document}

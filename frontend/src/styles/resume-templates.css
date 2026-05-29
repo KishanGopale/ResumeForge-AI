@@ -1,0 +1,259 @@
+/* ============================================
+   BASE RESUME STYLES (shared across templates)
+   ============================================ */
+.resume-paper {
+  background: #fff;
+  border: 1px solid #ddd;
+  max-width: 850px;
+  margin: 0 auto;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  line-height: 1.4;
+  color: #333;
+}
+
+.resume-paper * { box-sizing: border-box; }
+
+.r-name { font-weight: 700; }
+.r-contact { font-size: 9pt; }
+.r-contact a { text-decoration: none; }
+.r-section { margin-bottom: 10px; }
+.r-section-title { font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 5px; padding-bottom: 3px; }
+.r-entry { margin-bottom: 8px; }
+.r-entry-row { display: flex; justify-content: space-between; align-items: baseline; }
+.r-entry-row strong { font-weight: 700; }
+.r-entry-sub { display: flex; justify-content: space-between; font-style: italic; font-size: 9.5pt; color: #555; }
+.r-bullets { padding-left: 18px; margin-top: 3px; }
+.r-bullets li { font-size: 10pt; margin-bottom: 2px; list-style-type: disc; }
+.r-skills-row { font-size: 10pt; margin-bottom: 3px; }
+.r-skills-row strong { min-width: 130px; display: inline-block; }
+.r-summary { font-size: 10pt; margin-bottom: 4px; }
+
+/* Edit mode inputs */
+.r-edit-input {
+  border: 1px solid #2563eb;
+  border-radius: 3px;
+  padding: 2px 6px;
+  font-size: inherit;
+  font-family: inherit;
+  width: 100%;
+  background: #f0f7ff;
+}
+.r-edit-textarea {
+  border: 1px solid #2563eb;
+  border-radius: 3px;
+  padding: 4px 6px;
+  font-size: inherit;
+  font-family: inherit;
+  width: 100%;
+  resize: vertical;
+  background: #f0f7ff;
+}
+
+/* ============================================
+   TEMPLATE 1: Modern Helvetica
+   Clean, grey tones, sans-serif
+   ============================================ */
+.resume-paper.tpl-modern {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  padding: 40px 50px;
+  font-size: 10pt;
+}
+.tpl-modern .r-name {
+  font-size: 26pt;
+  text-align: center;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+.tpl-modern .r-contact {
+  text-align: center;
+  color: #666;
+  margin-bottom: 18px;
+  font-size: 9.5pt;
+}
+.tpl-modern .r-contact span { margin: 0 6px; }
+.tpl-modern .r-section-title {
+  font-size: 10.5pt;
+  color: #1a1a1a;
+  border-bottom: 2px solid #d4d4d4;
+  padding-bottom: 3px;
+}
+.tpl-modern .r-entry-row { font-size: 10pt; }
+.tpl-modern .r-entry-row span { color: #888; font-size: 9pt; }
+.tpl-modern .r-entry-sub span { color: #888; }
+
+/* ============================================
+   TEMPLATE 2: Classic Academic
+   Traditional, serif, blue links
+   ============================================ */
+.resume-paper.tpl-classic {
+  font-family: 'Times New Roman', Georgia, serif;
+  padding: 35px 45px;
+  font-size: 10.5pt;
+}
+.tpl-classic .r-name {
+  font-size: 24pt;
+  text-align: center;
+  color: #000;
+  margin-bottom: 6px;
+  font-variant: small-caps;
+}
+.tpl-classic .r-contact {
+  text-align: center;
+  color: #333;
+  margin-bottom: 16px;
+}
+.tpl-classic .r-contact a { color: #004080; }
+.tpl-classic .r-section-title {
+  font-size: 12pt;
+  color: #000;
+  border-bottom: 1px solid #000;
+  font-variant: small-caps;
+}
+.tpl-classic .r-entry-row { font-size: 10.5pt; }
+
+/* ============================================
+   TEMPLATE 3: Data Science Tech
+   Blue accent, modern, objective-driven
+   ============================================ */
+.resume-paper.tpl-datasci {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  padding: 35px 45px;
+  font-size: 10pt;
+}
+.tpl-datasci .r-name {
+  font-size: 24pt;
+  text-align: center;
+  color: #004f90;
+  margin-bottom: 2px;
+  font-variant: small-caps;
+}
+.tpl-datasci .r-contact {
+  text-align: center;
+  color: #555;
+  margin-bottom: 16px;
+}
+.tpl-datasci .r-section-title {
+  font-size: 11pt;
+  color: #004f90;
+  border-bottom: 2px solid #004f90;
+  font-variant: small-caps;
+}
+.tpl-datasci .r-entry-row span { color: #004f90; font-weight: 600; font-size: 9.5pt; }
+
+/* ============================================
+   TEMPLATE 4: Minimal ATS
+   Simple, ATS-friendly, no fancy formatting
+   ============================================ */
+.resume-paper.tpl-minimal {
+  font-family: 'Times New Roman', Georgia, serif;
+  padding: 30px 40px;
+  font-size: 10.5pt;
+}
+.tpl-minimal .r-name {
+  font-size: 22pt;
+  text-align: left;
+  color: #000;
+  margin-bottom: 2px;
+}
+.tpl-minimal .r-contact {
+  text-align: left;
+  color: #333;
+  margin-bottom: 14px;
+  font-size: 9.5pt;
+}
+.tpl-minimal .r-section-title {
+  font-size: 11pt;
+  color: #000;
+  border-bottom: 1px solid #000;
+  padding-bottom: 2px;
+}
+
+/* ============================================
+   TEMPLATE 5: Competitive Tech
+   BrickRed accent, bold, awards-focused
+   ============================================ */
+.resume-paper.tpl-competitive {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  padding: 35px 45px;
+  font-size: 10pt;
+}
+.tpl-competitive .r-name {
+  font-size: 24pt;
+  text-align: center;
+  color: #000;
+  margin-bottom: 4px;
+  font-variant: small-caps;
+  letter-spacing: 1px;
+}
+.tpl-competitive .r-contact {
+  text-align: center;
+  color: #555;
+  margin-bottom: 16px;
+}
+.tpl-competitive .r-section-title {
+  font-size: 10.5pt;
+  color: #b22222;
+  border-bottom: 2px solid #b22222;
+  font-variant: small-caps;
+  letter-spacing: 0.5px;
+}
+.tpl-competitive .r-entry-row span { font-weight: 700; font-size: 9.5pt; }
+.tpl-competitive .r-bullets li { font-size: 9.5pt; }
+
+/* ============================================
+   TEMPLATE 6: AI Engineer Bold
+   Bold headers, centered, subtitle, location icon
+   ============================================ */
+.resume-paper.tpl-aibold {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  padding: 30px 40px;
+  font-size: 10pt;
+}
+.tpl-aibold .r-name {
+  font-size: 28pt;
+  text-align: center;
+  color: #000;
+  margin-bottom: 2px;
+  font-variant: small-caps;
+  letter-spacing: 1.5px;
+}
+.tpl-aibold .r-subtitle {
+  text-align: center;
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 6px;
+}
+.tpl-aibold .r-contact {
+  text-align: center;
+  color: #444;
+  margin-bottom: 14px;
+  font-size: 9.5pt;
+}
+.tpl-aibold .r-section-title {
+  font-size: 11pt;
+  color: #000;
+  border-bottom: 1.5px solid #000;
+  font-variant: small-caps;
+  letter-spacing: 0.5px;
+  padding-bottom: 2px;
+}
+.tpl-aibold .r-entry-row { font-size: 10.5pt; }
+.tpl-aibold .r-entry-row span { font-size: 9.5pt; }
+.tpl-aibold .r-entry-sub { font-size: 9.5pt; }
+.tpl-aibold .r-skills-row { font-size: 10pt; margin-bottom: 2px; }
+.tpl-aibold .r-skills-row strong { min-width: 180px; }
+.tpl-aibold .r-bullets li { font-size: 9.5pt; margin-bottom: 1px; }
+.tpl-aibold .r-summary { font-size: 10pt; }
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+@media print {
+  .resume-paper {
+    box-shadow: none;
+    border: none;
+    margin: 0;
+    padding: 20px 30px !important;
+  }
+}
